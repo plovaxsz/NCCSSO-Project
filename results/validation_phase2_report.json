@@ -1,0 +1,20 @@
+{
+  "notebook": "04_graph_refinement_sheaf_model",
+  "metric": "dirac_compatibility_rel",
+  "error": 0.05481160547601811,
+  "threshold": 0.25,
+  "graph_spectrum_rel": {
+    "error": 2.1409462036691416,
+    "threshold": 0.12
+  },
+  "graph_edit_distance_rel": {
+    "error": 0.6666666666666666,
+    "threshold": 0.3
+  },
+  "adjacency_spectrum_rel": 3.9252311467066615e-16,
+  "laplacian_spectrum_rel": 2.9999999999969997,
+  "harvest_preview": {
+    "isham_master_errors": 4,
+    "atiyah_obstruction_extended": 10
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "graph_classifier": {
+    "probability": 0.6484802720607833,
+    "anomaly_score": 0.3515197279392167,
+    "label": 1.0
+  },
+  "phase2_report_keys": [
+    "adjacency_spectrum_rel",
+    "error",
+    "graph_edit_distance_rel",
+    "graph_spectrum_rel",
+    "harvest_preview",
+    "laplacian_spectrum_rel",
+    "metric",
+    "notebook",
+    "threshold"
+  ]
+}

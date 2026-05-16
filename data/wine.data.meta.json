@@ -1,0 +1,8 @@
+{
+  "id": "uci_wine",
+  "title": "Wine Dataset (UCI)",
+  "source": "UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine/wine.data",
+  "license": "Public Domain",
+  "filename": "wine.data"
+}

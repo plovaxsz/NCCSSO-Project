@@ -1,0 +1,18 @@
+[
+  {
+    "id": "uci_iris",
+    "title": "Iris Dataset (UCI)",
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data",
+    "source": "UCI Machine Learning Repository",
+    "license": "Public Domain",
+    "filename": "iris.data"
+  },
+  {
+    "id": "uci_wine",
+    "title": "Wine Dataset (UCI)",
+    "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine/wine.data",
+    "source": "UCI Machine Learning Repository",
+    "license": "Public Domain",
+    "filename": "wine.data"
+  }
+]

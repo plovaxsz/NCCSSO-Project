@@ -1,0 +1,6 @@
+pytest
+pytest-cov
+coverage
+nbconvert
+jupyter
+papermill

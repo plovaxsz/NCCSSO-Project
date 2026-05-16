@@ -1,0 +1,8 @@
+{
+  "id": "uci_iris",
+  "title": "Iris Dataset (UCI)",
+  "source": "UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data",
+  "license": "Public Domain",
+  "filename": "iris.data"
+}
