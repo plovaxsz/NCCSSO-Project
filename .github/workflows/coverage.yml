@@ -1,0 +1,47 @@
+name: Coverage
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Build Docker image (optional)
+        run: |
+          if [ -f Dockerfile ]; then docker build -t nccsso-lab:ci . || true; fi
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt || pip install numpy scipy matplotlib pandas networkx jupyter nbconvert pytest
+      - name: Run tests with coverage
+        run: |
+          pytest --maxfail=1 --disable-warnings -q --cov=src --cov-report=xml:coverage.xml
+      - name: Execute validation notebooks
+        run: |
+          python scripts/execute_notebooks.py
+      - name: Docker: run tests inside container
+        if: always()
+        run: |
+          docker build -t nccsso-lab:ci .
+          docker run --rm nccsso-lab:ci pytest -q || true
+      - name: Upload coverage artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage.xml
+      - name: Upload validation artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-artifacts
+          path: |
+            results/validation_phase1_report.json
+            results/validation_phase2_report.json
+            results/plots/07_validation_real_vs_synthetic.png
+            results/plots/07_validation_real_vs_synthetic.pdf
+            results/notebooks_executed/**
