@@ -1,0 +1,27 @@
+notebook,cell_index,cell_type,first_line_preview
+notebooks\01_minisuperspace_clifford_factorization.ipynb,1,markdown,# Minisuperspace Clifford Factorization
+notebooks\01_minisuperspace_clifford_factorization.ipynb,2,code,from pathlib import Path
+notebooks\02_two_point_spectral_triple.ipynb,1,markdown,# Two-Point Spectral Triple
+notebooks\02_two_point_spectral_triple.ipynb,2,code,from pathlib import Path
+notebooks\03_master_constraint_spectrum.ipynb,1,markdown,# Master Constraint Spectrum
+notebooks\03_master_constraint_spectrum.ipynb,2,code,from pathlib import Path
+notebooks\04_graph_refinement_sheaf_model.ipynb,1,markdown,# Graph Refinement Toy Model
+notebooks\04_graph_refinement_sheaf_model.ipynb,2,code,from pathlib import Path
+notebooks\04_graph_refinement_sheaf_model.ipynb,3,code,# Build a simple refinement sequence and visualize
+notebooks\04_graph_refinement_sheaf_model.ipynb,4,code,# Spectral convergence across levels
+notebooks\04_graph_refinement_sheaf_model.ipynb,5,code,# Plot gluing/compatibility errors between successive levels (if any)
+notebooks\04_graph_refinement_sheaf_model.ipynb,6,markdown,Interpretation: decreasing compatibility errors suggest spectral convergence under refinement; large errors indicate poor refinement compatibility.
+notebooks\04_graph_refinement_sheaf_model.ipynb,7,markdown,### Derivation trace and validation (Phase 2 preview)
+notebooks\04_graph_refinement_sheaf_model.ipynb,8,code,# Phase 2 validation: compare dirac embedding errors to Isham-derived example array
+notebooks\04_graph_refinement_sheaf_model.ipynb,9,code,# Phase 2 validation: graph spectrum comparison (interpolation-aware)
+notebooks\04_graph_refinement_sheaf_model.ipynb,10,code,# Phase 2 validation: graph edit-distance proxy plus adjacency-normalized spectrum
+notebooks\05_anomaly_cocycle_toy_model.ipynb,1,markdown,# Anomaly Cocycle Toy Model
+notebooks\05_anomaly_cocycle_toy_model.ipynb,2,code,from pathlib import Path
+notebooks\06_semiclassical_limit_parameter_sweep.ipynb,1,markdown,# Semiclassical Limit Parameter Sweep
+notebooks\06_semiclassical_limit_parameter_sweep.ipynb,2,code,from pathlib import Path
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,1,markdown,# Validation: Real vs Synthetic (Stratified)
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,2,code,from pathlib import Path
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,3,code,"def relative_l2(synthetic: np.ndarray, real: np.ndarray) -> float:"
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,4,markdown,## Derivation trace and next steps
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,5,code,"# Optional AI layer: deterministic surrogate confidence, PCA anomaly scoring, and graph classifier"
+notebooks\07_validation_real_vs_synthetic_stratified.ipynb,6,code,"# AI dashboard: confidence, anomaly, PCA reconstruction error, and graph classification"

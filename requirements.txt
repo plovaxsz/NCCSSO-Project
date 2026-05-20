@@ -1,0 +1,16 @@
+numpy
+scipy
+sympy
+matplotlib
+pandas
+networkx
+jupyter
+ipykernel
+pytest
+requests
+gwpy
+gwosc
+
+# Optional higher-fidelity waveform backends (install when supported by the Python version)
+pycbc
+lalsuite

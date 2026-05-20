@@ -1,0 +1,8 @@
+
+[gw]
+gwpy
+gwosc
+
+[pn-imr]
+pycbc
+lalsuite
